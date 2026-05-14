@@ -1,0 +1,11 @@
+{
+  "id": "Roledex",
+  "title": "Roledex",
+  "oneLiner": "Manage roledex of contacts",
+  "demoUrl": "https://github.com/kylemath/Roledex",
+  "screenshot": "https://raw.githubusercontent.com/kylemath/Roledex/main/screenshot.png",
+  "kind": "project",
+  "categories": [],
+  "tags": [],
+  "status": "published"
+}
